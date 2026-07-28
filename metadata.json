@@ -1,0 +1,6 @@
+{
+  "name": "Admin Dashboard",
+  "description": "Frontend-only admin dashboard built with Tailwind CSS and Vanilla JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
